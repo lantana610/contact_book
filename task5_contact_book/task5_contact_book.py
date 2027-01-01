@@ -29,3 +29,13 @@ def add_contact(contacts, name, phone, email):
         raise ValueError("Phone number cannot be empty.")
     if not email.strip():
         raise ValueError("Email cannot be empty.")
+
+    
+    contact = {
+        "name": name.strip(),
+        "phone": phone.strip(),
+        "email": email.strip(),
+    }
+    contacts.append(contact)
+    return contact
+
