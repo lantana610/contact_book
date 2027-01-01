@@ -15,3 +15,8 @@ def load_contacts(path=CONTACTS_FILE):
             return data if isinstance(data, list) else []
     except (json.JSONDecodeError, OSError):
         return []
+
+def save_contacts(contacts, path=CONTACTS_FILE):
+    """Write contacts list to JSON file."""
+    with open(path, "w") as f:
+        json.dump(contacts, f, indent=2)
