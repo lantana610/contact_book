@@ -25,4 +25,11 @@ between runs.
 
     Search name: ada
     1 match(es) for 'ada':
-      1. Ada Lovelace | 08012345678 | ada@example.com
+    1. Ada Lovelace | 08012345678 | ada@example.com
+
+      ## Test cases
+- Add valid contact → saved
+- Add with empty field → error message
+- Search by partial name → matches
+- Delete valid number → removed
+- Delete out-of-range → error message
