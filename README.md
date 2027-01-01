@@ -17,3 +17,12 @@ between runs.
 - Delete a contact by number
 - Contacts saved to contacts.json and loaded at startup
 - Every session logged to sample_output.txt
+
+## Sample output
+    All contacts:
+      1. Ada Lovelace | 08012345678 | ada@example.com
+      2. Grace Hopper | 08087654321 | grace@example.com
+
+    Search name: ada
+    1 match(es) for 'ada':
+      1. Ada Lovelace | 08012345678 | ada@example.com
