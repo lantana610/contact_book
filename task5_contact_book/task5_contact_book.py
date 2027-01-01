@@ -45,3 +45,12 @@ def search_contacts(contacts, query):
     if not q:
         return []
     return [c for c in contacts if q in c["name"].lower()]
+
+
+def delete_contact(contacts, index):
+    """Remove contact at index. Raises IndexError if out of range."""
+    if index < 0 or index >= len(contacts):
+        raise IndexError("No contact at that number.")
+    return contacts.pop(index)
+
+    
