@@ -24,3 +24,16 @@ class Tee:
             return
         for i, c in enumerate(contacts, 1):
             print(f"  {i}. {c['name']} | {c['phone']} | {c['email']}")
+
+def main():
+    log_file = open("sample_output.txt", "a")
+    original_stdout = sys.stdout
+    sys.stdout = Tee(sys.stdout, log_file)
+
+    try:
+        print(f"\n=== Run: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} ===")
+        print("=" * 40)
+        print("Contact Book")
+        print("=" * 40)
+
+        contacts = load_contacts()
