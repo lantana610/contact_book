@@ -74,3 +74,17 @@ def main():
                     continue
                 print("\nCurrent contacts:")
                 print_contacts(contacts)
+
+                try:
+                    idx = int(input("Number to delete: "))
+                    removed = delete_contact(contacts, idx - 1)
+                    save_contacts(contacts)
+                    print(f"Deleted: {removed['name']}")
+                except ValueError:
+                    print("Please enter a number.")
+                except IndexError as e:
+                    print(f"Error: {e}")
+
+            elif choice == "5":
+                print("Goodbye!")
+                break
