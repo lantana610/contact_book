@@ -20,3 +20,12 @@ def save_contacts(contacts, path=CONTACTS_FILE):
     """Write contacts list to JSON file."""
     with open(path, "w") as f:
         json.dump(contacts, f, indent=2)
+
+def add_contact(contacts, name, phone, email):
+    """Append a new contact. Raises ValueError if any field is empty."""
+    if not name.strip():
+        raise ValueError("Name cannot be empty.")
+    if not phone.strip():
+        raise ValueError("Phone number cannot be empty.")
+    if not email.strip():
+        raise ValueError("Email cannot be empty.")
