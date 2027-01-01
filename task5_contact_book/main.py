@@ -17,3 +17,10 @@ class Tee:
     def flush(self):
         for s in self.streams:
             s.flush()
+
+    def print_contacts(contacts):
+        if not contacts:
+            print("  (no contacts)")
+            return
+        for i, c in enumerate(contacts, 1):
+            print(f"  {i}. {c['name']} | {c['phone']} | {c['email']}")
