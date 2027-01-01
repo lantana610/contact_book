@@ -18,12 +18,14 @@ class Tee:
         for s in self.streams:
             s.flush()
 
-    def print_contacts(contacts):
-        if not contacts:
-            print("  (no contacts)")
-            return
-        for i, c in enumerate(contacts, 1):
-            print(f"  {i}. {c['name']} | {c['phone']} | {c['email']}")
+
+def print_contacts(contacts):
+    if not contacts:
+        print("  (no contacts)")
+        return
+    for i, c in enumerate(contacts, 1):
+        print(f"  {i}. {c['name']} | {c['phone']} | {c['email']}")
+
 
 def main():
     log_file = open("sample_output.txt", "a")
@@ -68,13 +70,13 @@ def main():
                 matches = search_contacts(contacts, query)
                 print(f"\n{len(matches)} match(es) for '{query}':")
                 print_contacts(matches)
+
             elif choice == "4":
                 if not contacts:
                     print("No contacts to delete.")
                     continue
                 print("\nCurrent contacts:")
                 print_contacts(contacts)
-
                 try:
                     idx = int(input("Number to delete: "))
                     removed = delete_contact(contacts, idx - 1)
