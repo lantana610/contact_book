@@ -47,3 +47,30 @@ def main():
             print("  5. Exit")
 
             choice = input("Choose an option (1-5): ").strip()
+
+            if choice == "1":
+                try:
+                    name = input("Name: ")
+                    phone = input("Phone: ")
+                    email = input("Email: ")
+                    add_contact(contacts, name, phone, email)
+                    save_contacts(contacts)
+                    print(f"Contact '{name.strip()}' added.")
+                except ValueError as e:
+                    print(f"Error: {e}")
+
+            elif choice == "2":
+                print("\nAll contacts:")
+                print_contacts(contacts)
+
+            elif choice == "3":
+                query = input("Search name: ").strip()
+                matches = search_contacts(contacts, query)
+                print(f"\n{len(matches)} match(es) for '{query}':")
+                print_contacts(matches)
+            elif choice == "4":
+                if not contacts:
+                    print("No contacts to delete.")
+                    continue
+                print("\nCurrent contacts:")
+                print_contacts(contacts)
