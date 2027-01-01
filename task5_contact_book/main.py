@@ -37,3 +37,13 @@ def main():
         print("=" * 40)
 
         contacts = load_contacts()
+
+        while True:
+            print("\nOptions:")
+            print("  1. Add contact")
+            print("  2. View all contacts")
+            print("  3. Search by name")
+            print("  4. Delete a contact")
+            print("  5. Exit")
+
+            choice = input("Choose an option (1-5): ").strip()
