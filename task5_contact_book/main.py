@@ -88,3 +88,17 @@ def main():
             elif choice == "5":
                 print("Goodbye!")
                 break
+
+            else:
+                print("Invalid choice. Please enter 1-5.")
+
+    except KeyboardInterrupt:
+        print("\n\nInterrupted. Goodbye!")
+
+    finally:
+        sys.stdout = original_stdout
+        log_file.close()
+
+
+if __name__ == "__main__":
+    main()
