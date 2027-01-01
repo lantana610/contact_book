@@ -39,3 +39,9 @@ def add_contact(contacts, name, phone, email):
     contacts.append(contact)
     return contact
 
+def search_contacts(contacts, query):
+    """Return contacts whose name contains query (case-insensitive)."""
+    q = query.strip().lower()
+    if not q:
+        return []
+    return [c for c in contacts if q in c["name"].lower()]
