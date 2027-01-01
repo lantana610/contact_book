@@ -1,0 +1,39 @@
+
+=== Run: 2027-01-01 22:24:25 ===
+========================================
+Contact Book
+========================================
+
+Options:
+  1. Add contact
+  2. View all contacts
+  3. Search by name
+  4. Delete a contact
+  5. Exit
+Choose an option (1-5): Name: Phone: Email: Contact 'Ada Lovelace' added.
+
+Options:
+  1. Add contact
+  2. View all contacts
+  3. Search by name
+  4. Delete a contact
+  5. Exit
+Choose an option (1-5): Name: Phone: Email: Contact 'Grace Hopper' added.
+
+Options:
+  1. Add contact
+  2. View all contacts
+  3. Search by name
+  4. Delete a contact
+  5. Exit
+Choose an option (1-5): Search name: 
+1 match(es) for 'ada':
+  1. Ada Lovelace | 08012345678 | ada@example.com
+
+Options:
+  1. Add contact
+  2. View all contacts
+  3. Search by name
+  4. Delete a contact
+  5. Exit
+Choose an option (1-5): Goodbye!
